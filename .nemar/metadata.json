@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Baumgartner, Robert": {
+      "orcid": "0000-0003-0899-4903",
+      "affiliations": [
+        {
+          "name": "Hearing Research Center, Boston University, Boston, MA 02215;"
+        },
+        {
+          "name": "Acoustics Research Institute, Austrian Academy of Sciences, Vienna 1040, Austria;"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.832899",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1073/pnas.1703247114",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001186",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001186",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from \"Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias\"",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "3.09 GB (16 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted EEG dataset from 15 participants supporting a study of auditory looming bias. The study examined asymmetries in behavioral and neural responses to spectral cues. Recordings were acquired with a Biosemi system at 512 Hz and total about 14.7 hours. The deposit is a signal-identical BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with a Biosemi system at a 512 Hz sampling rate in the exp1eeg task. BDF files were copied unmodified, with only header date and patient fields anonymised. All subjects gave informed consent under Boston University Institutional Review Board oversight.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory looming"
+    },
+    {
+      "term": "spectral cues"
+    },
+    {
+      "term": "auditory perception"
+    },
+    {
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+    }
+  ],
+  "source_hash": "8dc0fc63b4d1992ee167f295d5a63b8b2f9f179c0f3e1c76472012ab63155420"
+}
