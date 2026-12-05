@@ -1,0 +1,24 @@
+{
+  "Name": "Data from \"Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-SA-4.0",
+  "Authors": [
+    "Baumgartner, Robert"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.832899",
+      "URL": "https://zenodo.org/records/832899"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1073/pnas.1703247114",
+    "https://zenodo.org/records/832899"
+  ],
+  "EthicsApprovals": [
+    "All subjects gave informed consent as overseen by the Boston University Institutional Review Board. (https://doi.org/10.1073/pnas.1703247114)"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

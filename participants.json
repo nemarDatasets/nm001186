@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "Subject label taken from the upstream file or folder names"
+  }
+}
