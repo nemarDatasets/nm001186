@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from \"Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias\"",
+  "description": "BIDS-EEG conversion of a dataset from a study of auditory looming bias, in which listeners judged whether instantaneous spectral-contrast switches simulated via individualized HRTFs sounded approaching, receding, or static. It contains 32-channel scalp EEG with EOG and mastoid/earlobe channels from 15 normal-hearing listeners in Experiment I, along with decoded event markers. The data support analysis of behavioral and neural asymmetries in responses to spectral cues.",
+  "methods_description": "EEG was recorded at Boston University with a 512 Hz BioSemi ActiveTwo system, using 32 scalp electrodes, mastoid, EOG and earlobe reference channels. Listeners performed a 3-alternative forced-choice task (approaching, receding, static) on spectral-contrast switches at +90°, 0° and -90° azimuth, rendered with individualized HRTFs. Event markers were delivered via a TDT RP2.1 and extracted from the Status channel.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Robert Baumgartner": {
       "orcid": "0000-0003-0899-4903",
@@ -14,37 +19,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.832899",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1073/pnas.1703247114",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Data from \"Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias\"",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "3.09 GB (16 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".json",
-    ".tsv",
-    ".yml"
-  ],
-  "description": "A BIDS-formatted EEG dataset from 15 participants supporting a study of auditory looming bias. The study examined asymmetries in behavioral and neural responses to spectral cues. Recordings were acquired with a Biosemi system at 512 Hz and total about 14.7 hours. The deposit is a signal-identical BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded with a Biosemi system at a 512 Hz sampling rate in the exp1eeg task. BDF files were copied unmodified, with only header date and patient fields anonymised. All subjects gave informed consent under Boston University Institutional Review Board oversight.",
   "keywords": [
     {
       "term": "EEG"
@@ -56,13 +30,69 @@
       "term": "spectral cues"
     },
     {
-      "term": "auditory perception"
+      "term": "head-related transfer function"
     },
     {
       "term": "Auditory Perception",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+    },
+    {
+      "term": "Sound Localization",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013017"
     }
   ],
-  "source_hash": "8dc0fc63b4d1992ee167f295d5a63b8b2f9f179c0f3e1c76472012ab63155420"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.832899",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1073/pnas.1703247114",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001186",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001186",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "3.09 GB (16 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Boston University Hearing Research Center"
+    },
+    {
+      "funder_name": "Austrian Science Fund",
+      "award_number": "J3803-N30",
+      "award_title": "SpExCue"
+    },
+    {
+      "funder_name": "European Commission",
+      "award_number": "691229",
+      "award_title": "ALT"
+    }
+  ],
+  "source_hash": "4134440b8a15838f80628f6a1ce64154d74bdb690c17d16a26d0b616eeb63a97"
 }
