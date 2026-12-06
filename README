@@ -1,38 +1,16 @@
 # Data from "Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias"
 
-## What this dataset is
+## Overview
 
-BIDS (raw) EEG dataset: Data from "Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias". This deposit contains 15 participant(s); 15 EEG recording(s); task(s): exp1eeg. Source record: https://zenodo.org/records/832899.
-Supporting material for Baumgartner et al. (2017): "Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias" in Proc Natl Acad Sci USA; www.pnas.org/cgi/doi/10.1073/pnas.1703247114
+Signal-identical BIDS-EEG (`BIDS 1.10.0`, `DatasetType: raw`) conversion of Zenodo `https://zenodo.org/records/832899` (`DOI: 10.5281/zenodo.832899`, `v1`, `CC-BY-SA-4.0`), accompanying Baumgartner, Reed, Tóth, Best, Majdak, Colburn, & Shinn-Cunningham (2017, *Proc. Natl. Acad. Sci. U.S.A.*, `https://doi.org/10.1073/pnas.1703247114`).
 
-This BIDS dataset contains 15 recordings (15 BDF) from 15 subject labels, 14.7 h of data in total (measured from the file headers).
+- **Participants (`15` of `15` Experiment I listeners, `14.656381` hours total):** The paper reports `15` normal-hearing paid volunteers (aged `20`–`29` years, `M = 24`, `SD = 3.7`; `10` female, `5` male) in Experiment I (`Exp. II` collected behavioral responses only without EEG). All `15` upstream `Exp1eeg_S##.bdf` recordings (`sub-09`–`sub-18`, `sub-20`–`sub-22`, `sub-24`, `sub-26`) are included; per-subject age and sex are not released upstream.
+- **Task key (`task-exp1eeg`):** Experiment I of Baumgartner et al. (2017), in which listeners performed 3-alternative forced-choice (`approaching`, `receding`, or `static`) judgments of instantaneous spectral-contrast switches (`C1` in `{0, 0.5, 1}` to `C2` in `{0, 0.5, 1}`, `ISI = 0 ms`) simulated via individualized HRTFs at `+90°` (left), `0°` (front), or `-90°` (right) azimuth.
+- **EEG acquisition & channel mapping (`512.0 Hz` BioSemi ActiveTwo, Boston `60 Hz` mains):** Recorded at Boston University (`ActiveView` software, `CMS/DRL` active common-mode acquisition, `104.0 Hz` sinc anti-aliasing low-pass, DC `low_cutoff = n/a`). Channel descriptions and types in `*_channels.tsv` follow the paper and upstream `chanLocs_refA.locs`: `A1`–`A32` are the `32` `10-20` scalp `EEG` electrodes (`Fp1`–`Cz`, rows `1`–`32` of `chanLocs_refA.locs`), `EXG1`/`EXG2` are mastoid electrodes `TP9`/`TP10` (`MISC`, rows `33`–`34`, placed but not used as reference), `EXG3`–`EXG5` are `vEOG`/`hEOGl`/`hEOGr` (`EOG`, rows `35`–`37`), `EXG6`/`EXG7` are the bilateral earlobe reference electrodes (`MISC`, used for offline referencing in the paper), `EXG8` is unconnected (`MISC`, `status = bad`, flat), and `Status` (`TRIG`) carries the TDT `RP2.1` digital event markers.
+- **Events (`task-exp1eeg_events.json`):** Extracted from the low byte of `Status` across all `15/15` BDFs and decoded using upstream `TriggerCodeInfo.txt` (`3`-digit azimuth/spectral-contrast stimulus codes and `5`–`9` response/consistency codes). Upstream `analysis.zip` (MATLAB/EEGLAB/FieldTrip scripts and behavioral/HRTF `.mat` files), `TriggerCodeInfo.txt`, and `chanLocs_refA.locs` are available at the Zenodo record.
 
+## Citation, licence, and ethics (`2026-12-06`)
 
-## Citation and contact
-
-Baumgartner, Robert. "Data from "Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias"". https://zenodo.org/records/832899. This deposit is a signal-identical BIDS conversion of that release.
-
-## Source
-Upstream record: Data from "Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias", https://doi.org/10.5281/zenodo.832899 (CC-BY-SA-4.0), retrieved 2026-12-05.
-Associated publication: https://doi.org/10.1073/pnas.1703247114
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 15 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
-
-## What was converted
-- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 1 .txt file(s); 1 .locs file(s); everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
-
-## Conversion
-
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 512.0 Hz.
-
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC-BY-SA-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: All subjects gave informed consent as overseen by the Boston University Institutional Review Board. (https://doi.org/10.1073/pnas.1703247114).
-
-## At a glance
-
-- 15 participant(s); 15 EEG recording(s); task(s): exp1eeg; device (sidecar): Biosemi; sampling 512.0 Hz (conversion is signal-identical; details in Conversion above).
+- **Dataset citation (`SourceDatasets` / `Authors`):** Robert Baumgartner (2017). *Data from "Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias"* (`v1`). Zenodo, `https://doi.org/10.5281/zenodo.832899` (`Authors` matches the sole Zenodo creator; see *PNAS* article for all 7 co-authors).
+- **Licence:** `CC-BY-SA-4.0` (Creative Commons Attribution-ShareAlike 4.0 International; see `LICENSE`).
+- **Ethics approvals (`EthicsApprovals`):** `"All subjects gave informed consent as overseen by the Boston University Institutional Review Board."` (verbatim from *Materials and Methods — Subjects* of Baumgartner et al., 2017, `https://doi.org/10.1073/pnas.1703247114`).

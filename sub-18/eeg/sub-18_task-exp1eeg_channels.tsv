@@ -1,42 +1,42 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-A1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A3	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A4	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A5	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A6	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A9	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A10	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A11	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A12	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A13	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A14	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A15	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A16	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A17	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A18	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A19	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A20	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A21	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A22	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A23	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A24	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A25	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A26	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A27	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A28	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A29	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A30	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A31	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-A32	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG1	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG2	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG3	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG4	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG5	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG6	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG7	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-EXG8	EEG	uV	0.0	104.0	ElectroEncephaloGram	512	good	n/a
-Status	TRIG	n/a	0.0	104.0	Trigger	512	good	n/a
+A1	EEG	uV	n/a	104.0	Fp1 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 1)	512	good	n/a
+A2	EEG	uV	n/a	104.0	AF3 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 2)	512	good	n/a
+A3	EEG	uV	n/a	104.0	F7 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 3)	512	good	n/a
+A4	EEG	uV	n/a	104.0	F3 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 4)	512	good	n/a
+A5	EEG	uV	n/a	104.0	FC1 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 5)	512	good	n/a
+A6	EEG	uV	n/a	104.0	FC5 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 6)	512	good	n/a
+A7	EEG	uV	n/a	104.0	T7 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 7)	512	good	n/a
+A8	EEG	uV	n/a	104.0	C3 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 8)	512	good	n/a
+A9	EEG	uV	n/a	104.0	CP1 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 9)	512	good	n/a
+A10	EEG	uV	n/a	104.0	CP5 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 10)	512	good	n/a
+A11	EEG	uV	n/a	104.0	P7 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 11)	512	good	n/a
+A12	EEG	uV	n/a	104.0	P3 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 12)	512	good	n/a
+A13	EEG	uV	n/a	104.0	Pz 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 13)	512	good	n/a
+A14	EEG	uV	n/a	104.0	PO3 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 14)	512	good	n/a
+A15	EEG	uV	n/a	104.0	O1 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 15)	512	good	n/a
+A16	EEG	uV	n/a	104.0	Oz 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 16)	512	good	n/a
+A17	EEG	uV	n/a	104.0	O2 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 17)	512	good	n/a
+A18	EEG	uV	n/a	104.0	PO4 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 18)	512	good	n/a
+A19	EEG	uV	n/a	104.0	P4 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 19)	512	good	n/a
+A20	EEG	uV	n/a	104.0	P8 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 20)	512	good	n/a
+A21	EEG	uV	n/a	104.0	CP6 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 21)	512	good	n/a
+A22	EEG	uV	n/a	104.0	CP2 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 22)	512	good	n/a
+A23	EEG	uV	n/a	104.0	C4 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 23)	512	good	n/a
+A24	EEG	uV	n/a	104.0	T8 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 24)	512	good	n/a
+A25	EEG	uV	n/a	104.0	FC6 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 25)	512	good	n/a
+A26	EEG	uV	n/a	104.0	FC2 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 26)	512	good	n/a
+A27	EEG	uV	n/a	104.0	F4 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 27)	512	good	n/a
+A28	EEG	uV	n/a	104.0	F8 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 28)	512	good	n/a
+A29	EEG	uV	n/a	104.0	AF4 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 29)	512	good	n/a
+A30	EEG	uV	n/a	104.0	Fp2 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 30)	512	good	n/a
+A31	EEG	uV	n/a	104.0	Fz 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 31)	512	good	n/a
+A32	EEG	uV	n/a	104.0	Cz 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 32)	512	good	n/a
+EXG1	MISC	uV	n/a	104.0	TP9 mastoid electrode (upstream chanLocs_refA.locs row 33; not used as reference per Baumgartner et al., 2017)	512	good	n/a
+EXG2	MISC	uV	n/a	104.0	TP10 mastoid electrode (upstream chanLocs_refA.locs row 34; not used as reference per Baumgartner et al., 2017)	512	good	n/a
+EXG3	EOG	uV	n/a	104.0	vEOG electrooculogram electrode (upstream chanLocs_refA.locs row 35)	512	good	n/a
+EXG4	EOG	uV	n/a	104.0	hEOGl electrooculogram electrode (upstream chanLocs_refA.locs row 36)	512	good	n/a
+EXG5	EOG	uV	n/a	104.0	hEOGr electrooculogram electrode (upstream chanLocs_refA.locs row 37)	512	good	n/a
+EXG6	MISC	uV	n/a	104.0	External earlobe reference electrode (used for offline earlobe referencing in Baumgartner et al., 2017)	512	good	n/a
+EXG7	MISC	uV	n/a	104.0	External earlobe reference electrode (used for offline earlobe referencing in Baumgartner et al., 2017)	512	good	n/a
+EXG8	MISC	uV	n/a	104.0	Unconnected BioSemi external input	512	bad	not connected (flat)
+Status	TRIG	n/a	n/a	n/a	BioSemi 24-bit digital trigger channel (TDT RP2.1 stimulus & response codes)	512	good	n/a

@@ -1,3 +1,8 @@
+1.0.2 2026-12-06
+  - Mapped A1-A32 scalp labels (Fp1..Cz) and re-typed EXG3-EXG5 -> EOG (vEOG, hEOGl, hEOGr), EXG1-EXG2 -> MISC (mastoids TP9/TP10), EXG6-EXG7 -> MISC (earlobe references), and EXG8 -> MISC (bad/unconnected) from upstream chanLocs_refA.locs across all 15 *_channels.tsv.
+  - Extracted 15/15 *_events.tsv tables from BioSemi Status channel and added task-exp1eeg_events.json from upstream TriggerCodeInfo.txt.
+  - Populated BioSemi ActiveTwo sidecar metadata (60 Hz Boston mains, CMS/DRL & earlobe reference, 104 Hz sinc low-pass), removed URL suffix from EthicsApprovals quote, added CC-BY-SA-4.0 LICENSE and SourceDatasets Version='v1', and documented Experiment I task & 15-listener count in README.
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

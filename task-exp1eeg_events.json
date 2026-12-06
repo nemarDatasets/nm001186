@@ -1,0 +1,63 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds relative to recording start.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds (0 for digital impulse trigger).",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-based sample index in the 512 Hz BDF recording."
+  },
+  "value": {
+    "Description": "8-bit integer trigger code on BioSemi Status low byte (TDT RP2.1, documented in upstream TriggerCodeInfo.txt): stimulus codes combine azimuth (000=+90 deg left, 100=0 deg front, 200=-90 deg right) + initial spectral contrast C1 (10=0, 20=0.5, 30=1) + final spectral contrast C2 (1=0, 2=0.5, 3=1); listener response codes are 5=approaching, 6=receding, 7=static, 8=consistent, 9=inconsistent."
+  },
+  "trial_type": {
+    "Description": "Decoded event category per upstream TriggerCodeInfo.txt.",
+    "Levels": {
+      "response_approaching": "Listener 3-AFC response: 'approaching' (TriggerCodeInfo.txt code 5).",
+      "response_receding": "Listener 3-AFC response: 'receding' (TriggerCodeInfo.txt code 6).",
+      "response_static": "Listener 3-AFC response: 'static' (TriggerCodeInfo.txt code 7).",
+      "feedback_consistent": "Response classified as consistent (TriggerCodeInfo.txt code 8).",
+      "feedback_inconsistent": "Response classified as inconsistent (TriggerCodeInfo.txt code 9).",
+      "stim_left_90deg_C1_0_to_C2_0": "Instantaneous HRTF spectral-contrast switch from C1=0 to C2=0 at +90 deg (left) azimuth (TriggerCodeInfo.txt).",
+      "stim_left_90deg_C1_0_to_C2_0.5": "Instantaneous HRTF spectral-contrast switch from C1=0 to C2=0.5 at +90 deg (left) azimuth (TriggerCodeInfo.txt).",
+      "stim_left_90deg_C1_0_to_C2_1": "Instantaneous HRTF spectral-contrast switch from C1=0 to C2=1 at +90 deg (left) azimuth (TriggerCodeInfo.txt).",
+      "stim_left_90deg_C1_0.5_to_C2_0": "Instantaneous HRTF spectral-contrast switch from C1=0.5 to C2=0 at +90 deg (left) azimuth (TriggerCodeInfo.txt).",
+      "stim_left_90deg_C1_0.5_to_C2_0.5": "Instantaneous HRTF spectral-contrast switch from C1=0.5 to C2=0.5 at +90 deg (left) azimuth (TriggerCodeInfo.txt).",
+      "stim_left_90deg_C1_0.5_to_C2_1": "Instantaneous HRTF spectral-contrast switch from C1=0.5 to C2=1 at +90 deg (left) azimuth (TriggerCodeInfo.txt).",
+      "stim_left_90deg_C1_1_to_C2_0": "Instantaneous HRTF spectral-contrast switch from C1=1 to C2=0 at +90 deg (left) azimuth (TriggerCodeInfo.txt).",
+      "stim_left_90deg_C1_1_to_C2_0.5": "Instantaneous HRTF spectral-contrast switch from C1=1 to C2=0.5 at +90 deg (left) azimuth (TriggerCodeInfo.txt).",
+      "stim_left_90deg_C1_1_to_C2_1": "Instantaneous HRTF spectral-contrast switch from C1=1 to C2=1 at +90 deg (left) azimuth (TriggerCodeInfo.txt).",
+      "stim_front_0deg_C1_0_to_C2_0": "Instantaneous HRTF spectral-contrast switch from C1=0 to C2=0 at 0 deg (front) azimuth (TriggerCodeInfo.txt).",
+      "stim_front_0deg_C1_0_to_C2_0.5": "Instantaneous HRTF spectral-contrast switch from C1=0 to C2=0.5 at 0 deg (front) azimuth (TriggerCodeInfo.txt).",
+      "stim_front_0deg_C1_0_to_C2_1": "Instantaneous HRTF spectral-contrast switch from C1=0 to C2=1 at 0 deg (front) azimuth (TriggerCodeInfo.txt).",
+      "stim_front_0deg_C1_0.5_to_C2_0": "Instantaneous HRTF spectral-contrast switch from C1=0.5 to C2=0 at 0 deg (front) azimuth (TriggerCodeInfo.txt).",
+      "stim_front_0deg_C1_0.5_to_C2_0.5": "Instantaneous HRTF spectral-contrast switch from C1=0.5 to C2=0.5 at 0 deg (front) azimuth (TriggerCodeInfo.txt).",
+      "stim_front_0deg_C1_0.5_to_C2_1": "Instantaneous HRTF spectral-contrast switch from C1=0.5 to C2=1 at 0 deg (front) azimuth (TriggerCodeInfo.txt).",
+      "stim_front_0deg_C1_1_to_C2_0": "Instantaneous HRTF spectral-contrast switch from C1=1 to C2=0 at 0 deg (front) azimuth (TriggerCodeInfo.txt).",
+      "stim_front_0deg_C1_1_to_C2_0.5": "Instantaneous HRTF spectral-contrast switch from C1=1 to C2=0.5 at 0 deg (front) azimuth (TriggerCodeInfo.txt).",
+      "stim_front_0deg_C1_1_to_C2_1": "Instantaneous HRTF spectral-contrast switch from C1=1 to C2=1 at 0 deg (front) azimuth (TriggerCodeInfo.txt).",
+      "stim_right_minus90deg_C1_0_to_C2_0": "Instantaneous HRTF spectral-contrast switch from C1=0 to C2=0 at -90 deg (right) azimuth (TriggerCodeInfo.txt).",
+      "stim_right_minus90deg_C1_0_to_C2_0.5": "Instantaneous HRTF spectral-contrast switch from C1=0 to C2=0.5 at -90 deg (right) azimuth (TriggerCodeInfo.txt).",
+      "stim_right_minus90deg_C1_0_to_C2_1": "Instantaneous HRTF spectral-contrast switch from C1=0 to C2=1 at -90 deg (right) azimuth (TriggerCodeInfo.txt).",
+      "stim_right_minus90deg_C1_0.5_to_C2_0": "Instantaneous HRTF spectral-contrast switch from C1=0.5 to C2=0 at -90 deg (right) azimuth (TriggerCodeInfo.txt).",
+      "stim_right_minus90deg_C1_0.5_to_C2_0.5": "Instantaneous HRTF spectral-contrast switch from C1=0.5 to C2=0.5 at -90 deg (right) azimuth (TriggerCodeInfo.txt).",
+      "stim_right_minus90deg_C1_0.5_to_C2_1": "Instantaneous HRTF spectral-contrast switch from C1=0.5 to C2=1 at -90 deg (right) azimuth (TriggerCodeInfo.txt).",
+      "stim_right_minus90deg_C1_1_to_C2_0": "Instantaneous HRTF spectral-contrast switch from C1=1 to C2=0 at -90 deg (right) azimuth (TriggerCodeInfo.txt).",
+      "stim_right_minus90deg_C1_1_to_C2_0.5": "Instantaneous HRTF spectral-contrast switch from C1=1 to C2=0.5 at -90 deg (right) azimuth (TriggerCodeInfo.txt).",
+      "stim_right_minus90deg_C1_1_to_C2_1": "Instantaneous HRTF spectral-contrast switch from C1=1 to C2=1 at -90 deg (right) azimuth (TriggerCodeInfo.txt).",
+      "status_code_10": "Additional digital transition code (10) recorded on BioSemi Status channel.",
+      "status_code_110": "Additional digital transition code (110) recorded on BioSemi Status channel.",
+      "status_code_120": "Additional digital transition code (120) recorded on BioSemi Status channel.",
+      "status_code_130": "Additional digital transition code (130) recorded on BioSemi Status channel.",
+      "status_code_20": "Additional digital transition code (20) recorded on BioSemi Status channel.",
+      "status_code_210": "Additional digital transition code (210) recorded on BioSemi Status channel.",
+      "status_code_220": "Additional digital transition code (220) recorded on BioSemi Status channel.",
+      "status_code_230": "Additional digital transition code (230) recorded on BioSemi Status channel.",
+      "status_code_254": "Additional digital transition code (254) recorded on BioSemi Status channel.",
+      "status_code_30": "Additional digital transition code (30) recorded on BioSemi Status channel."
+    }
+  }
+}

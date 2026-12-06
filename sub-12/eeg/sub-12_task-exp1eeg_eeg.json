@@ -1,18 +1,29 @@
 {
   "TaskName": "exp1eeg",
-  "Manufacturer": "Biosemi",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 60,
   "SamplingFrequency": 512.0,
   "SoftwareFilters": "n/a",
   "RecordingDuration": 3315.998046875,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
-  "EEGPlacementScheme": "n/a",
-  "EEGChannelCount": 40,
-  "EOGChannelCount": 0,
+  "EEGReference": "CMS/DRL (offline re-referenced to bilateral earlobes EXG6/EXG7 in Baumgartner et al., 2017)",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "10-20",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 3,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
-  "MiscChannelCount": 0,
-  "TriggerChannelCount": 1
+  "MiscChannelCount": 5,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Experiment I of Baumgartner et al. (2017): 3-alternative forced-choice ('approaching', 'receding', or 'static') discrimination of instantaneous spectral-contrast switches (C1 in {0, 0.5, 1} to C2 in {0, 0.5, 1}, ISI = 0 ms) presented in individualized HRTF virtual acoustics at +90 deg (left), 0 deg (front), or -90 deg (right) azimuth.",
+  "ManufacturersModelName": "ActiveTwo",
+  "SoftwareVersions": "ActiveView",
+  "InstitutionName": "Hearing Research Center, Boston University",
+  "InstitutionAddress": "Boston, MA 02215, USA",
+  "HardwareFilters": {
+    "AntiAliasingFilter": {
+      "Type": "5th order sinc low-pass",
+      "HighCutoffFrequencyHz": 104.0
+    }
+  }
 }

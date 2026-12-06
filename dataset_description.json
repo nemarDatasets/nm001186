@@ -4,12 +4,13 @@
   "DatasetType": "raw",
   "License": "CC-BY-SA-4.0",
   "Authors": [
-    "Baumgartner, Robert"
+    "Robert Baumgartner"
   ],
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.832899",
-      "URL": "https://zenodo.org/records/832899"
+      "URL": "https://zenodo.org/records/832899",
+      "Version": "v1"
     }
   ],
   "ReferencesAndLinks": [
@@ -17,8 +18,13 @@
     "https://zenodo.org/records/832899"
   ],
   "EthicsApprovals": [
-    "All subjects gave informed consent as overseen by the Boston University Institutional Review Board. (https://doi.org/10.1073/pnas.1703247114)"
+    "All subjects gave informed consent as overseen by the Boston University Institutional Review Board."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite Baumgartner et al. (2017, Proc. Natl. Acad. Sci. U.S.A., https://doi.org/10.1073/pnas.1703247114) and the Zenodo data release (Baumgartner, 2017, https://doi.org/10.5281/zenodo.832899).",
+  "Funding": [
+    "Austrian Science Fund (Project SpExCue, Grant J3803-N30)",
+    "European Commission (Project ALT, Grant 691229)",
+    "Boston University Hearing Research Center"
+  ]
 }

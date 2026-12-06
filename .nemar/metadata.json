@@ -2,14 +2,14 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "authors": {
-    "Baumgartner, Robert": {
+    "Robert Baumgartner": {
       "orcid": "0000-0003-0899-4903",
       "affiliations": [
         {
-          "name": "Hearing Research Center, Boston University, Boston, MA 02215;"
+          "name": "Hearing Research Center, Boston University"
         },
         {
-          "name": "Acoustics Research Institute, Austrian Academy of Sciences, Vienna 1040, Austria;"
+          "name": "Acoustics Research Institute, Austrian Academy of Sciences"
         }
       ]
     }
@@ -23,16 +23,6 @@
     {
       "identifier": "10.1073/pnas.1703247114",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001186",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001186",
-      "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
   ],
