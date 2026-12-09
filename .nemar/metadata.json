@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from \"Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias\"",
-  "description": "BIDS-EEG conversion of a dataset from a study of auditory looming bias, in which listeners judged whether instantaneous spectral-contrast switches simulated via individualized HRTFs sounded approaching, receding, or static. It contains 32-channel scalp EEG with EOG and mastoid/earlobe channels from 15 normal-hearing listeners in Experiment I, along with decoded event markers. The data support analysis of behavioral and neural asymmetries in responses to spectral cues.",
-  "methods_description": "EEG was recorded at Boston University with a 512 Hz BioSemi ActiveTwo system, using 32 scalp electrodes, mastoid, EOG and earlobe reference channels. Listeners performed a 3-alternative forced-choice task (approaching, receding, static) on spectral-contrast switches at +90°, 0° and -90° azimuth, rendered with individualized HRTFs. Event markers were delivered via a TDT RP2.1 and extracted from the Status channel.",
+  "description": "EEG recordings from 15 normal-hearing listeners performing a 3-alternative forced-choice task, judging approaching, receding, or static motion from instantaneous spectral-contrast switches. The stimuli were rendered with individualized HRTFs at three azimuths. The dataset supports study of asymmetries in behavioral and neural responses to spectral cues and the generality of the auditory looming bias. It is a BIDS-EEG conversion of a Zenodo release.",
+  "methods_description": "EEG was recorded at Boston University with a 512 Hz BioSemi ActiveTwo system (32 scalp electrodes, mastoid, EOG and earlobe reference channels). Digital event markers came from a TDT RP2.1. Listeners judged spectral-contrast switches (C1 to C2 in {0, 0.5, 1}) simulated via individualized HRTFs at +90°, 0° and -90° azimuth.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,7 +24,7 @@
       "term": "EEG"
     },
     {
-      "term": "auditory looming"
+      "term": "auditory looming bias"
     },
     {
       "term": "spectral cues"
@@ -33,14 +33,12 @@
       "term": "head-related transfer function"
     },
     {
+      "term": "auditory motion perception"
+    },
+    {
       "term": "Auditory Perception",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
-    },
-    {
-      "term": "Sound Localization",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013017"
     }
   ],
   "related_identifiers": [
@@ -65,20 +63,6 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "3.09 GB (16 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".json",
-    ".tsv",
-    ".yml"
-  ],
   "funding_references": [
     {
       "funder_name": "Boston University Hearing Research Center"
@@ -94,5 +78,20 @@
       "award_title": "ALT"
     }
   ],
-  "source_hash": "4134440b8a15838f80628f6a1ce64154d74bdb690c17d16a26d0b616eeb63a97"
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "3.09 GB (16 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "00f6d3b8aae7836cb58880b14fb0816b2d1d522c9805b2acd26603942ccbf204"
 }
