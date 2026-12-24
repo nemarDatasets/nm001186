@@ -20,7 +20,7 @@
   "EthicsApprovals": [
     "All subjects gave informed consent as overseen by the Boston University Institutional Review Board."
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite Baumgartner et al. (2017, Proc. Natl. Acad. Sci. U.S.A., https://doi.org/10.1073/pnas.1703247114) and the Zenodo data release (Baumgartner, 2017, https://doi.org/10.5281/zenodo.832899).",
   "Funding": [
     "Austrian Science Fund (Project SpExCue, Grant J3803-N30)",
