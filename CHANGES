@@ -1,3 +1,7 @@
+1.0.3 2026-12-24
+  - channels.tsv: status bad for A16 (Oz) in sub-17, A5 (FC1) in sub-21 and A17 (O2) in sub-26, the channels listed in the authors' Exp1eeg_S*_badchan.mat files (upstream analysis.zip).
+  - README: new section on these bad channels and on the content of the upstream analysis.zip (scripts, EEGLAB, ICA outputs, bad-channel lists; no behavioral or HRTF files). Receipt in code/receipts. Version 1.0.2 -> 1.0.3.
+
 1.0.2 2026-12-06
   - Mapped A1-A32 scalp labels (Fp1..Cz) and re-typed EXG3-EXG5 -> EOG (vEOG, hEOGl, hEOGr), EXG1-EXG2 -> MISC (mastoids TP9/TP10), EXG6-EXG7 -> MISC (earlobe references), and EXG8 -> MISC (bad/unconnected) from upstream chanLocs_refA.locs across all 15 *_channels.tsv.
   - Extracted 15/15 *_events.tsv tables from BioSemi Status channel and added task-exp1eeg_events.json from upstream TriggerCodeInfo.txt.

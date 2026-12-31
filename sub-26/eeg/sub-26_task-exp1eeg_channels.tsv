@@ -15,7 +15,7 @@ A13	EEG	uV	n/a	104.0	Pz 10-20 scalp EEG electrode (upstream chanLocs_refA.locs r
 A14	EEG	uV	n/a	104.0	PO3 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 14)	512	good	n/a
 A15	EEG	uV	n/a	104.0	O1 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 15)	512	good	n/a
 A16	EEG	uV	n/a	104.0	Oz 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 16)	512	good	n/a
-A17	EEG	uV	n/a	104.0	O2 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 17)	512	good	n/a
+A17	EEG	uV	n/a	104.0	O2 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 17)	512	bad	listed in the authors' Exp1eeg_S26_badchan.mat (analysis.zip, Zenodo 832899)
 A18	EEG	uV	n/a	104.0	PO4 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 18)	512	good	n/a
 A19	EEG	uV	n/a	104.0	P4 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 19)	512	good	n/a
 A20	EEG	uV	n/a	104.0	P8 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 20)	512	good	n/a

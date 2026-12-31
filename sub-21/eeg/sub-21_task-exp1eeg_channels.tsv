@@ -3,7 +3,7 @@ A1	EEG	uV	n/a	104.0	Fp1 10-20 scalp EEG electrode (upstream chanLocs_refA.locs r
 A2	EEG	uV	n/a	104.0	AF3 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 2)	512	good	n/a
 A3	EEG	uV	n/a	104.0	F7 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 3)	512	good	n/a
 A4	EEG	uV	n/a	104.0	F3 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 4)	512	good	n/a
-A5	EEG	uV	n/a	104.0	FC1 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 5)	512	good	n/a
+A5	EEG	uV	n/a	104.0	FC1 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 5)	512	bad	listed in the authors' Exp1eeg_S21_badchan.mat (analysis.zip, Zenodo 832899)
 A6	EEG	uV	n/a	104.0	FC5 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 6)	512	good	n/a
 A7	EEG	uV	n/a	104.0	T7 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 7)	512	good	n/a
 A8	EEG	uV	n/a	104.0	C3 10-20 scalp EEG electrode (upstream chanLocs_refA.locs row 8)	512	good	n/a
