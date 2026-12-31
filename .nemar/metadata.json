@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from \"Asymmetries in behavioral and neural responses to spectral cues demonstrate the generality of auditory looming bias\"",
-  "description": "EEG recordings from 15 normal-hearing listeners performing a 3-alternative forced-choice task, judging approaching, receding, or static motion from instantaneous spectral-contrast switches. The stimuli were rendered with individualized HRTFs at three azimuths. The dataset supports study of asymmetries in behavioral and neural responses to spectral cues and the generality of the auditory looming bias. It is a BIDS-EEG conversion of a Zenodo release.",
-  "methods_description": "EEG was recorded at Boston University with a 512 Hz BioSemi ActiveTwo system (32 scalp electrodes, mastoid, EOG and earlobe reference channels). Digital event markers came from a TDT RP2.1. Listeners judged spectral-contrast switches (C1 to C2 in {0, 0.5, 1}) simulated via individualized HRTFs at +90°, 0° and -90° azimuth.",
+  "description": "EEG recordings from 15 normal-hearing listeners performing a three-alternative forced-choice task (approaching, receding, or static) on instantaneous spectral-contrast switches. The stimuli were simulated with individualized HRTFs at three azimuths. The study examines asymmetries in behavioral and neural responses to spectral cues as evidence for a general auditory looming bias. This BIDS-EEG conversion of the Zenodo release includes events decoded from the trigger channel and channel metadata, including bad-channel annotations.",
+  "methods_description": "EEG was recorded at Boston University with a 512 Hz BioSemi ActiveTwo system: 32 scalp electrodes, mastoid, EOG and earlobe reference channels, and a trigger channel carrying TDT RP2.1 event markers. Listeners judged spectral-contrast switches (C1 to C2 in {0, 0.5, 1}, ISI = 0 ms) presented via individualized HRTFs at +90°, 0° and -90° azimuth.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,7 @@
       "term": "head-related transfer function"
     },
     {
-      "term": "auditory motion perception"
+      "term": "auditory perception"
     },
     {
       "term": "Auditory Perception",
@@ -90,8 +90,8 @@
     ".bdf",
     ".json",
     ".md",
-    ".tsv",
-    ".yml"
+    ".py",
+    ".tsv"
   ],
-  "source_hash": "00f6d3b8aae7836cb58880b14fb0816b2d1d522c9805b2acd26603942ccbf204"
+  "source_hash": "2cc0867160b5002818701a464af947e124425fca1dd88af0124fbae3bec5a706"
 }
